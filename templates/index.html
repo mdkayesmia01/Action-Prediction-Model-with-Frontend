@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Human Action Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 Human Action Detection</h1>
+        <p>Upload a short video (2–10 seconds) of a person performing an action.</p>
+
+        <form action="{{ url_for('predict') }}" method="post" enctype="multipart/form-data">
+            <div class="upload-box">
+                <input type="file" name="video" accept="video/*" required>
+            </div>
+            <button type="submit" class="btn">Upload & Detect</button>
+        </form>
+    </div>
+</body>
+</html>
